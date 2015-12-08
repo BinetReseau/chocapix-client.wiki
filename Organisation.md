@@ -10,8 +10,10 @@ Tout ce qui est intéressant se trouve dans le dossier `app/`.
 * `auth/auth.js` contient la gestion de la connexion et du token ;
 * `magicbar/` contient le code concernant la MagicBar™ ;
 * `meal/` contient la partie bouffe à plusieurs ;
+* `ranking/` contient les services pour les classements ;
 * `root/` contient la partie root (l'administration globale de tous les bars et objets globaux) ;
 * `settings/` contient la page Préférences d'un utilisateur ;
+* `stats/` contient les services pour les graphs ;
 * et surtout `API/` contient tout le reste (liste des aliments, des utilisateurs...).
 
 ### components/API/
