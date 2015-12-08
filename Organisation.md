@@ -4,7 +4,8 @@ Tout ce qui est intéressant se trouve dans le dossier `app/`.
 `common/` contient le layout général ; `common/bars.js` contient le contrôleur de la page listant tous les bars ; `common/main.js` est la porte d'entrée dans un bar : il contient le chargement de toutes les données qui sont ensuite mises en cache, le contrôleur de la page d'accueil d'un bar.
 
 ### components/
-* `components/` contient tout ce qui est intéressant.
+`components/` contient tout ce qui est intéressant :
+
 * `admin/` contient la partie administration d'un bar ;
 * `auth/auth.js` contient la gestion de la connexion et du token ;
 * `magicbar/` contient le code concernant la MagicBar™ ;
