@@ -9,7 +9,7 @@ chocapix/
 
 Il faut avoir la bonne configuration pour pouvoir lancer le serveur via `./manage.py runserver` depuis le répertoire `chocapix-server` (voir le README correspondant).
 
-Il faut ensuite installer `protractor` via `npm install -g protractor` puis il faut exécuter `webdriver-manager update`.
+Il faut ensuite installer `protractor` via `npm install -g protractor` (en root) puis il faut exécuter `webdriver-manager update` (en root toujours).
 
 Ensuite, dans le dossier `chocapix-client`, il faut lancer un `grunt serve` qu'il faut laisser tourner.
 
