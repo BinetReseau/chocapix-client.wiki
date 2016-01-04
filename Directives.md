@@ -114,3 +114,15 @@ Toutes les directives sont définies dans `API/food/food.js`. Elles sont pour la
         * `2 Pots de 1 kg de Nutella`
         * `<bars:itemdetails itemdetails="itemdetailsSaucisson" qty="4"></bars:itemdetails>`
         * `4 x 300 g de Saucisson Saint-Agaune`
+
+* `barsBuyitem`
+    * Paramètres :
+        * `buyitem` : objet `BuyItem`
+    * Résultat : affiche le nom complet de l'aliment acheté en tenant compte du nombre d'éléments dans un pack
+    * Exemples :
+        * `<bars:buyitem itemdetails="buyitemPotDeNutella"></bars:buyitem>`
+        * `1 Pot de 1 kg de Nutella`
+        * `<bars:buyitem itemdetails="buyitemCoca"></bars:buyitem>`
+        * `1 canette de 33 cl de Coca-Cola`
+        * `<bars:buyitem itemdetails="buyitemCocaPack"></bars:buyitem>`
+        * `10 canettes de 33 cl de Coca-Cola`
