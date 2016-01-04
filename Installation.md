@@ -7,7 +7,7 @@ bower install
 ```
 
 ## Configuration
-L'URL du back-end peut être modifiée dans le fichier app/app.js, via la variable APIURL.url. OFFURL.url permet d'indiquer l'URL d'OpenFoodFacts.
+L'URL du back-end peut être modifiée dans le fichier `app/app.js`, via la variable `APIURL.url`. `OFFURL.url` permet d'indiquer l'URL d'OpenFoodFacts.
 
 ## Utilisation
 Pour lancer le front et développer, il suffit de faire :
