@@ -62,11 +62,11 @@ Toutes les directives sont définies dans `API/food/food.js`. Elles sont pour la
         * `out` (optionnel) : string, `'buy'` pour que l'affichage soit en unité d'achat, `undefined` (par défaut) pour que l'affichage soit en unité de vente
     * Résultat : affiche le nom complet de l'aliment acheté, la quantité si précisée (convertie dans la bonne unité si nécessaire) et un lien vers la page du `SellItem` correspondant
     * Exemples, avec l'aliment Nutella. L'unité de vente est le `g`, l'unité d'achat est le `kg` et le contenant est le `Pot` qui vaut `1 kg`.
-        * `<bars:stockitem item="sellitemNutella"></bars:stockitem>`
+        * `<bars:stockitem item="stockitemNutella"></bars:stockitem>`
         * `<a title="Voir la fiche de cet aliment" href="#/avironjone/food/14">Pot de 1 kg de Nutella</a>`
-        * `<bars:stockitem item="sellitemNutella" qty="100"></bars:stockitem>`
+        * `<bars:stockitem item="stockitemNutella" qty="100"></bars:stockitem>`
         * `100 g de <a title="Voir la fiche de cet aliment" href="#/avironjone/food/14">Pot de 1 kg de Nutella</a>`
-        * `<bars:stockitem item="sellitemNutella" qty="100" out="'buy'"></bars:stockitem>`
+        * `<bars:stockitem item="stockitemNutella" qty="100" out="'buy'"></bars:stockitem>`
         * `0,1 kg de <a title="Voir la fiche de cet aliment" href="#/avironjone/food/14">Pot de 1 kg de Nutella</a>`
 
 * `barsStockitemQty`
@@ -76,9 +76,9 @@ Toutes les directives sont définies dans `API/food/food.js`. Elles sont pour la
         * `out` (optionnel) : string, `'buy'` pour que l'affichage soit en unité d'achat, `undefined` (par défaut) pour que l'affichage soit en unité de vente
     * Résultat : affiche la quantité (convertie dans la bonne unité si nécessaire). L'unité n'est pas affichée.
     * Exemples :
-        * `<bars:stockitem:qty item="sellitemNutella" qty="100"></bars:stockitem:qty>`
+        * `<bars:stockitem:qty item="stockitemNutella" qty="100"></bars:stockitem:qty>`
         * `100`
-        * `<bars:stockitem:qty item="sellitemNutella" qty="100" out="'buy'"></bars:stockitem:qty>`
+        * `<bars:stockitem:qty item="stockitemNutella" qty="100" out="'buy'"></bars:stockitem:qty>`
         * `0,1`
 
 
@@ -90,13 +90,27 @@ Toutes les directives sont définies dans `API/food/food.js`. Elles sont pour la
         * `unit` (optionnel) : booléan, false pour ne pas afficher l'unité, true pour l'afficher
     * Résultat : affiche le prix de la quantité précisée (en effectuant les conversions nécessaires), ou le prix unitaire et l'unité si demandée
     * Exemples :
-        * `<bars:stockitem:price item="sellitemNutella"></bars:stockitem:price>`
+        * `<bars:stockitem:price item="stockitemNutella"></bars:stockitem:price>`
         * `0,0038 € / g` : on affiche le prix unitaire de vente
-        * `<bars:stockitem:price item="sellitemNutella" out="'buy'"></bars:stockitem:price>`
+        * `<bars:stockitem:price item="stockitemNutella" out="'buy'"></bars:stockitem:price>`
         * `3,10 €` : on affiche le prix unitaire d'achat (on achète au `kg` et il n'y a pas de taxe)
-        * `<bars:stockitem:price item="sellitemNutella" out="'buy'" unit="true"></bars:stockitem:price>`
+        * `<bars:stockitem:price item="stockitemNutella" out="'buy'" unit="true"></bars:stockitem:price>`
         * `3,10 € / kg` : même chose mais on affiche l'unité
-        * `<bars:stockitem:price item="sellitemNutella" qty="100"></bars:stockitem:price>`
+        * `<bars:stockitem:price item="stockitemNutella" qty="100"></bars:stockitem:price>`
         * `0,38 €` : on affiche le prix de vente de la quantité précisée
-        * `<bars:stockitem:price item="sellitemNutella" qty="100" out="'buy'"></bars:stockitem:price>`
+        * `<bars:stockitem:price item="stockitemNutella" qty="100" out="'buy'"></bars:stockitem:price>`
         * `0,31 €` : on affiche le prix d'achat de la quantité précisée
+
+
+* `barsItemdetails`
+    * Paramètres :
+        * `itemdetails` : objet `ItemDetails`
+        * `qty` : quantité (en unité d'achat de  l'`ItemDetails`). Mettre à 1 pour afficher simplement le nom de l'aliment.
+    * Résultat : affiche le nom complet de l'aliment acheté et la quantité si précisée.
+    * Exemples :
+        * `<bars:itemdetails itemdetails="itemdetailsNutella" qty="1"></bars:itemdetails>`
+        * `Pot de 1 kg de Nutella`
+        * `<bars:itemdetails itemdetails="itemdetailsNutella" qty="2"></bars:itemdetails>`
+        * `2 Pots de 1 kg de Nutella`
+        * `<bars:itemdetails itemdetails="itemdetailsSaucisson" qty="4"></bars:itemdetails>`
+        * `4 x 300 g de Saucisson Saint-Agaune`
